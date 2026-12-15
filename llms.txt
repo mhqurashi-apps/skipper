@@ -1,0 +1,15 @@
+# Skipper
+
+> A bilingual chore chart for children aged 3 to 9 and the adults who live with them, in Arabic and English side by side.
+
+## Pages
+
+- [Home](https://mhqurashi-apps.github.io/skipper/): The app, in one page.
+- [Privacy Policy](https://mhqurashi-apps.github.io/skipper/privacy.html): What the app collects, which is nothing.
+- [Privacy Policy](https://mhqurashi-apps.github.io/skipper/privacy.ar.html): What the app collects, which is nothing.
+- [Support](https://mhqurashi-apps.github.io/skipper/support.html): How to reach a person, and what to bring.
+
+## The app
+
+- Name: Skipper
+- Support: mhqurashi.apps+support@gmail.com
