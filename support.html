@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Support &middot; Skipper</title>
+<meta name="description" content="Support for Skipper: the parent PIN, the chores and their steps, the coins and the rewards, the calendar and the languages, the backup, and the purchases.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo2:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --canvas: #FBFAF5;
+    --surface: #FFFFFF;
+    --ink: #1B1F2A;
+    --muted: #5A6273;
+    --hairline: #E4E1D8;
+    --sea: #141B2D;
+    --raised: #1C2540;
+    --accent: #C9530A;
+    --signal: #F97218;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    padding: 40px 20px 72px;
+    background: var(--canvas);
+    color: var(--ink);
+    font: 17px/1.68 Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  }
+  main { max-width: 720px; margin: 0 auto; }
+  h1, h2 { font-family: Baloo2, "Trebuchet MS", Georgia, serif; font-weight: 700; letter-spacing: -.01em; }
+  h1 { font-size: 2.6rem; line-height: 1.1; margin: 0 0 6px; }
+  h2 { font-size: 1.35rem; margin: 38px 0 10px; }
+  h3 { font-size: 1rem; margin: 22px 0 4px; }
+  p { margin: 0 0 15px; }
+  .updated { color: var(--muted); font-size: .92rem; margin-bottom: 8px; letter-spacing: .01em; }
+  .lede {
+    background: var(--surface);
+    border: 1px solid var(--hairline);
+    border-radius: 10px;
+    padding: 20px 22px;
+    margin: 26px 0 10px;
+  }
+  .lede strong { color: var(--accent); }
+  .app {
+    background: var(--sea);
+    color: #FBFAF5;
+    border-radius: 14px;
+    padding: 22px 24px;
+    margin: 18px 0;
+  }
+  .app h3 { margin-top: 0; color: var(--signal); }
+  .app a { color: #FBFAF5; }
+  .app p:last-child { margin-bottom: 0; }
+  ul { margin: 0 0 15px; padding-left: 22px; }
+  li { margin-bottom: 8px; }
+  code { background: #F0EEE6; padding: 2px 6px; border-radius: 4px; font-size: .92em; }
+  a { color: var(--accent); }
+  .table-wrap { overflow-x: auto; margin: 6px 0 18px; }
+  table { width: 100%; border-collapse: collapse; font-size: .97rem; min-width: 520px; }
+  th, td { text-align: left; vertical-align: top; padding: 9px 10px 9px 0; border-bottom: 1px solid var(--hairline); }
+  th { color: var(--muted); font-weight: 500; font-size: .82rem; text-transform: uppercase; letter-spacing: .06em; }
+  td:first-child { white-space: nowrap; }
+  .tail {
+    margin-top: 44px;
+    padding-top: 20px;
+    border-top: 1px solid var(--hairline);
+    color: var(--muted);
+    font-size: .95rem;
+  }
+</style>
+</head>
+<body>
+<main>
+  <h1>Support</h1>
+  <p class="updated">Skipper &middot; a bilingual chore chart for children and the adults who live with them</p>
+
+  <div class="lede">
+    <p><strong>Something not working?</strong> Tell us what happened and we will
+    help. Include the app version and your device model. There is no account
+    and no ticket system: we answer by email.</p>
+  </div>
+
+  <h2>Get in touch</h2>
+  <p>Email:
+  <a href="mailto:mhqurashi.apps+support@gmail.com">mhqurashi.apps+support@gmail.com</a></p>
+  <p>It helps to know the app version (Settings &rarr; the version at the
+  bottom of the screen) and the device. The privacy policy is
+  <a href="privacy.html">here</a>.</p>
+
+  <h2>The parent PIN</h2>
+  <ul>
+    <li><strong>I forgot the PIN.</strong> The PIN is the way in, and it is
+    the only way in &mdash; there is nowhere else to ask, and nobody to ask.
+    Clearing the app's data resets the app, and you set up the family again.
+    Nothing is lost that matters: the app holds nothing of yours.</li>
+    <li><strong>Three wrong tries.</strong> The lock waits a minute, then five,
+    then fifteen. A child who keeps guessing gets slower, and a parent who
+    forgets is not locked out of their own family for ever.</li>
+    <li><strong>I want to change it.</strong> Settings &rarr; Change parent
+    PIN. The old PIN is asked for, so a child cannot change it.</li>
+    <li><strong>The grown-up's half will not open.</strong> The PIN is asked
+    for every time the phone becomes the child's, and the session lasts fifteen
+    minutes. If no PIN has been set yet, the app says so at the door.</li>
+  </ul>
+
+  <h2>The child's day</h2>
+  <ul>
+    <li><strong>The chores are not showing.</strong> The child's day shows the
+    chores of <em>today</em>. A chore with a schedule that says "evening" waits
+    for the evening, and one that says "morning" for the morning. The parent
+    can change the schedule of a chore in the chore editor.</li>
+    <li><strong>A chore with steps.</strong> A chore may have steps, and the
+    child walks them one at a time. A step with a picture is a picture first.</li>
+    <li><strong>The coins have not landed.</strong> Coins land when a grown-up
+    approves the chore. Until then the chore is waiting for an approval, on
+    the parent's dashboard.</li>
+    <li><strong>The child is in the wrong language.</strong> The language
+    follows the phone's language the first time, and then the app's own
+    setting: Settings &rarr; Culture &amp; language.</li>
+  </ul>
+
+  <h2>Rewards</h2>
+  <ul>
+    <li><strong>A reward is not showing.</strong> The shelf shows the rewards
+    that are affordable and the ones nearly earned, so a child can see what
+    they are working towards.</li>
+    <li><strong>A reward cannot be bought.</strong> It costs more coins than
+    the child has. The number on the card says how many are still to go.</li>
+    <li><strong>The coins are not right.</strong> The ledger in History &amp;
+    ledger shows every coin that came in and every coin that went out, with
+    the day it happened.</li>
+  </ul>
+
+  <h2>The calendar and the days of the house</h2>
+  <ul>
+    <li><strong>The date under the logo.</strong> The app writes the date of
+    today in the Gregorian calendar, and the family can switch to the Hijri
+    one in Settings &rarr; Culture &amp; language. The switch shows both dates,
+    so there is no guessing which one is on.</li>
+    <li><strong>Ramadan and Eid.</strong> The routine pack can be switched to
+    the seasonal one in Settings &rarr; Ramadan &amp; Eid.</li>
+    <li><strong>Prayer times.</strong> The slots can be switched to be
+    prayer-aware in Settings &rarr; Prayer-aware slots. Those slots never earn
+    coins, and worship is never gamified.</li>
+  </ul>
+
+  <h2>Your data</h2>
+  <ul>
+    <li><strong>Where is it?</strong> On your phone, in the app's own private
+    space. Nothing is uploaded, because there is nowhere to upload it to.</li>
+    <li><strong>Taking a backup.</strong> Settings &rarr; Backup writes an
+    encrypted file where you choose to put it. It is sealed with a key derived
+    from your PIN, so nobody can read it without the PIN &mdash; including
+    us.</li>
+    <li><strong>Starting again.</strong> Uninstalling the app, or clearing its
+    data, deletes everything it holds. The backup files you saved are yours and
+    stay where you put them.</li>
+  </ul>
+
+  <h2>The purchases</h2>
+  <ul>
+    <li><strong>What it costs.</strong> The price is the store's, in your
+    country's currency, and the store is the only one who sets it.</li>
+    <li><strong>Cancelling.</strong> In your store's own settings. The app
+    asks the store whether the subscription is active, and stops the paid
+    features when it says no.</li>
+    <li><strong>A new phone.</strong> The purchase comes back with your
+    account, because the store remembers it. The app asks the store at every
+    launch.</li>
+    <li><strong>A renewal that failed.</strong> The store retries, and the
+    paid features keep working for a little while, so a child's morning is not
+    taken away over a card that expired overnight.</li>
+  </ul>
+
+  <div class="tail">
+    <p>Skipper &middot; <a href="index.html">Home</a> &middot;
+    <a href="privacy.html">Privacy</a> &middot;
+    <a href="support.html">Support</a></p>
+  </div>
+</main>
+</body>
+</html>
